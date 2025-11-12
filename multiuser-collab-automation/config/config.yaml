@@ -1,0 +1,15 @@
+site_url: "https://www.saucedemo.com"
+
+delays:
+  action_delay: 2   # seconds between actions for visualization
+
+items:
+  chrome_user:
+    - "Sauce Labs Backpack"
+    - "Sauce Labs Bike Light"
+    - "Sauce Labs Bolt T-Shirt"
+
+  firefox_user:
+    - "Sauce Labs Fleece Jacket"
+    - "Sauce Labs Onesie"
+    - "Test.allTheThings() T-Shirt (Red)"

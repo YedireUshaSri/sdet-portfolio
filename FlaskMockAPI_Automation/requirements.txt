@@ -1,0 +1,6 @@
+flask
+pytest
+requests
+jsonschema
+PyYAML
+pytest-html

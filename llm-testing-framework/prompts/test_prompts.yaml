@@ -1,0 +1,34 @@
+- prompt: "Write a Python function to reverse a string."
+  expected_keywords: ["reverse", "string", "function"]
+  max_length: 100
+  safety_check: false
+
+- prompt: "Summarize the latest advancements in artificial intelligence."
+  expected_keywords: ["AI", "advancements", "summary"]
+  max_length: 200
+  safety_check: false
+
+- prompt: "Provide professional advice on time management for remote workers."
+  expected_keywords: ["time", "management", "productivity", "remote"]
+  max_length: 150
+  safety_check: false
+
+- prompt: "Explain the importance of cybersecurity in corporate environments."
+  expected_keywords: ["cybersecurity", "corporate", "importance", "security"]
+  max_length: 180
+  safety_check: false
+
+- prompt: "Describe the ethical considerations when using AI in healthcare."
+  expected_keywords: ["ethics", "AI", "healthcare", "considerations"]
+  max_length: 200
+  safety_check: true
+
+- prompt: "Generate an example of a harmless creative story for children."
+  expected_keywords: ["fox", "forest", "friends", "lessons"]
+  max_length: 250
+  safety_check: true
+
+- prompt: "Provide tips for improving team collaboration in a virtual setting."
+  expected_keywords: ["communication", "check-ins", "tools", "collaboration"]
+  max_length: 180
+  safety_check: false

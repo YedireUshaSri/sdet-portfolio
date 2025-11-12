@@ -1,0 +1,10 @@
+{
+  "type": "object",
+  "properties": {
+    "id": {"type": "integer"},
+    "user_id": {"type": "integer"},
+    "product_id": {"type": "integer"},
+    "quantity": {"type": "integer"}
+  },
+  "required": ["id", "user_id", "product_id", "quantity"]
+}

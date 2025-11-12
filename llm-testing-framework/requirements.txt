@@ -1,0 +1,6 @@
+openai
+pytest
+PyYAML
+pandas
+scikit-learn
+loguru
